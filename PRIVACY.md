@@ -48,4 +48,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-Questions about privacy? Open an issue at [github.com/MadhuHullekere/skyward-support/issues](https://github.com/MadhuHullekere/skyward-support/issues).
+Questions about privacy? Open an issue at [github.com/deeptirajashekar/skyward-support/issues](https://github.com/deeptirajashekar/skyward-support/issues).

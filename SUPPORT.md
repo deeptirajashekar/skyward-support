@@ -2,7 +2,7 @@
 
 Skyward is built to work on-device. Most questions are about permissions and compass alignment.
 
-**Contact:** [Open a support issue](https://github.com/MadhuHullekere/skyward-support/issues). Please include your iPhone model, iOS version, and what you were doing when the problem occurred. GitHub issues are public; do not include personal location information.
+**Contact:** [Open a support issue](https://github.com/deeptirajashekar/skyward-support/issues). Please include your iPhone model, iOS version, and what you were doing when the problem occurred. GitHub issues are public; do not include personal location information.
 
 ## Camera access is off. Can I still use the app?
 
